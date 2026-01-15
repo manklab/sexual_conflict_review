@@ -1,0 +1,203 @@
+procedure,procedure_name,trait,trait_name,trait_category,n_obs,n_genotypes,sd_index,sd,rMF
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_001_001,Response amplitude - BN,physiology,68729,3611,,0.038,0.748
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_002_001,Response amplitude - PP1,physiology,68731,3611,,0.051,0.765
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_003_001,Response amplitude - PP2,physiology,68725,3611,,-0.139,0.747
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_004_001,Response amplitude - PP3,physiology,68731,3611,,-0.104,0.749
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_005_001,Response amplitude - PP4,physiology,31535,1302,,-0.028,0.882
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_006_001,Response amplitude - S,physiology,68343,3594,,0.355,0.872
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_007_001,Response amplitude - PP1_S,physiology,68350,3594,,0.336,0.879
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_008_001,Response amplitude - PP2_S,physiology,68344,3594,,0.306,0.89
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_009_001,Response amplitude - PP3_S,physiology,68350,3594,,0.248,0.871
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_010_001,Response amplitude - PP4_S,physiology,31535,1302,,0.173,0.856
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_033_001,% Pre-pulse inhibition - PPI1,physiology,68333,3594,0.044,-0.059,0.786
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_034_001,% Pre-pulse inhibition - PPI2,physiology,68327,3594,0.022,-0.084,0.817
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_035_001,% Pre-pulse inhibition - PPI3,physiology,68333,3594,0.01,0.023,0.766
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_036_001,% Pre-pulse inhibition - PPI4,physiology,31536,1302,0.02,0.133,0.752
+IMPC_ACS_003,Acoustic Startle and Pre-pulse Inhibition (PPI),IMPC_ACS_037_001,% Pre-pulse inhibition - Global,physiology,31530,1301,0.016,-0.007,0.724
+IMPC_ABR_002,Auditory Brain Stem Response,IMPC_ABR_002_001,Click-evoked ABR threshold,physiology,17535,3090,,0.084,0.919
+IMPC_ABR_002,Auditory Brain Stem Response,IMPC_ABR_004_001,6kHz-evoked ABR Threshold,physiology,30798,4404,,0.238,0.904
+IMPC_ABR_002,Auditory Brain Stem Response,IMPC_ABR_006_001,12kHz-evoked ABR Threshold,physiology,30806,4404,,0.058,0.923
+IMPC_ABR_002,Auditory Brain Stem Response,IMPC_ABR_008_001,18kHz-evoked ABR Threshold,physiology,30781,4403,,-0.038,0.899
+IMPC_ABR_002,Auditory Brain Stem Response,IMPC_ABR_010_001,24kHz-evoked ABR Threshold,physiology,30685,4400,,-0.089,0.879
+IMPC_ABR_002,Auditory Brain Stem Response,IMPC_ABR_012_001,30kHz-evoked ABR Threshold,physiology,30185,4397,,-0.081,0.833
+IMPC_DXA_001,Body Composition (DEXA lean/fat),IMPC_DXA_002_001,Fat mass,morphology,81898,4346,0.155,-0.937,0.313
+IMPC_DXA_001,Body Composition (DEXA lean/fat),IMPC_DXA_005_001,Bone Mineral Content (excluding skull),morphology,81045,4316,0.069,1.02,0.305
+IMPC_DXA_001,Body Composition (DEXA lean/fat),IMPC_DXA_006_001,Body length,morphology,67662,3724,0.002,-0.136,0.499
+IMPC_DXA_001,Body Composition (DEXA lean/fat),IMPC_DXA_010_001,Bone Area,morphology,81046,4316,0.034,0.575,0.437
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_001_001,Sodium,physiology,49468,2470,0.009,-0.43,
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_002_001,Potassium,physiology,49249,2470,0.093,-0.893,0.412
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_004_001,Urea (Blood Urea Nitrogen - BUN),physiology,73486,2949,0.01,-0.118,0.461
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_005_001,Creatinine,physiology,65688,2523,0.107,0.595,0.284
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_006_001,Total protein,physiology,73404,2945,0.005,0.112,0.372
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_007_001,Albumin,physiology,74225,2950,0.064,1.359,0.301
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_008_001,Total bilirubin,physiology,72729,2939,0.011,-0.059,0.526
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_009_001,Calcium,physiology,73880,2948,0.001,-0.052,0.327
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_010_001,Phosphorus,physiology,73250,2947,0.027,0.28,0.499
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_011_001,Iron,physiology,47260,2301,0.185,1.291,0.162
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_012_001,Aspartate aminotransferase,physiology,73624,2950,0.007,0.037,0.574
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_013_001,Alanine aminotransferase,physiology,74021,2950,0.127,-0.375,0.519
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_014_001,Alkaline phosphatase,physiology,73703,2937,0.39,2.773,0.593
+IMPC_CBC_001,Clinical Chemistry,IMPC_CBC_015_001,Total cholesterol,physiology,73572,2947,0.058,-0.517,0.643
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_016_001,HDL-cholesterol,physiology,67324,2793,0.127,0.934,0.614
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_017_001,Triglycerides,physiology,72229,2933,0.136,0.378,0.366
+IMPC_CBC_001,Clinical Chemistry,IMPC_CBC_018_001,Glucose,physiology,73210,2949,0.044,0.237,0.135
+IMPC_CBC_001,Clinical Chemistry,IMPC_CBC_020_001,Fructosamine,physiology,31243,1655,0.049,0.808,0.35
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_021_001,Lipase,physiology,6620,264,0.014,0.076,0.886
+IMPC_CBC_003,Clinical Chemistry,IMPC_CBC_022_001,Lactate dehydrogenase,physiology,3675,115,0.123,-0.327,0.466
+IMPC_CBC_001,Clinical Chemistry,IMPC_CBC_023_001,Alpha-amylase,physiology,37847,1790,0.144,-1.307,0.643
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_024_001,UIBC (unsaturated iron binding capacity),physiology,6681,264,0.07,0.433,0.429
+IMPC_CBC_001,Clinical Chemistry,IMPC_CBC_025_001,LDL-cholesterol,physiology,21025,1079,0.113,-0.848,0.361
+IMPC_CBC_001,Clinical Chemistry,IMPC_CBC_026_001,Free fatty acids,physiology,23343,1416,0.051,0.214,0.311
+IMPC_CBC_002,Clinical Chemistry,IMPC_CBC_028_001,Creatine kinase,physiology,31464,1616,0.052,0.078,0.858
+IMPC_CSD_003,Combined SHIRPA and Dysmorphology,IMPC_CSD_032_001,Locomotor activity,behavior,70051,3822,0.139,-0.473,0.333
+IMPC_ECH_001,Echo,IMPC_ECH_001_001,End-Systolic Diameter,morphology,5954,733,0.014,-0.105,0.625
+IMPC_ECH_001,Echo,IMPC_ECH_002_001,End-Diastolic Diameter,morphology,5954,733,0.011,-0.144,0.634
+IMPC_ECH_001,Echo,IMPC_ECH_003_001,Stroke Volume,physiology,13123,1014,0.022,-0.112,0.538
+IMPC_ECH_001,Echo,IMPC_ECH_004_001,Ejection Fraction,physiology,15275,1186,,0.044,0.636
+IMPC_ECH_001,Echo,IMPC_ECH_005_001,Fractional Shortening,physiology,19414,1193,,0.036,0.687
+IMPC_ECH_001,Echo,IMPC_ECH_006_001,Cardiac Output,physiology,13101,612,0.022,-0.12,0.527
+IMPC_ECH_001,Echo,IMPC_ECH_008_001,LVIDd,physiology,19414,1193,0.011,-0.122,0.544
+IMPC_ECH_001,Echo,IMPC_ECH_009_001,LVPWd,physiology,19415,1193,0.004,0.036,0.317
+IMPC_ECH_001,Echo,IMPC_ECH_010_001,LVAWs,physiology,8078,905,0.014,0.12,0.585
+IMPC_ECH_001,Echo,IMPC_ECH_011_001,LVIDs,physiology,19415,1193,0.013,-0.078,0.605
+IMPC_ECH_001,Echo,IMPC_ECH_012_001,LVPWs,physiology,15274,1186,0.009,-0.115,0.411
+IMPC_ECH_001,Echo,IMPC_ECH_013_001,HR,physiology,19406,789,0.011,-0.065,0.509
+IMPC_ECH_001,Echo,IMPC_ECH_014_001,Body Temp,physiology,3798,194,,-0.003,0.966
+IMPC_ECH_001,Echo,IMPC_ECH_018_001,Respiration Rate,physiology,10723,589,0.031,0.067,0.689
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_001_001,Number of signals,physiology,58260,3272,0.011,-0.044,0.451
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_002_001,HR,physiology,61035,3387,0.015,0.418,0.486
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_003_001,CV,physiology,37965,2288,,0.37,0.5
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_004_001,RR,physiology,61034,3387,0.015,0.414,0.475
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_005_001,PQ,physiology,37178,2247,0.019,-0.128,0.605
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_006_001,PR,physiology,61036,3387,0.015,0.201,0.597
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_007_001,QRS,physiology,61022,3387,0.007,0.097,0.624
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_008_001,ST,physiology,56467,3204,0.014,-0.311,0.514
+IMPC_ECG_002,Electrocardiogram (ECG),IMPC_ECG_009_002,QTc,physiology,3889,621,0.005,0.197,0.635
+IMPC_ECG_002,Electrocardiogram (ECG),IMPC_ECG_010_001,HRV,physiology,37178,2247,0.311,0.399,0.463
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_011_001,QTc Dispersion,physiology,38928,2315,0.023,-0.057,0.694
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_012_001,Mean SR amplitude,physiology,37172,2247,0.134,0.288,0.405
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_013_001,Mean R amplitude,physiology,40058,2315,0.156,0.302,0.328
+IMPC_ECG_001,Electrocardiogram (ECG),IMPC_ECG_014_001,rMSSD,physiology,37176,2247,0.193,0.324,0.648
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_054_001,Min left eye lens density,morphology,4271,149,,0.033,0.898
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_055_001,Max left eye lens density,morphology,4271,149,,0.097,0.92
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_056_001,Mean left eye lens density,morphology,4271,149,,0.089,0.937
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_057_001,Min right eye lens density,morphology,4242,149,,0.004,0.883
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_058_001,Max right eye lens density,morphology,4242,149,,0.026,0.719
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_059_001,Mean right eye lens density,morphology,4242,149,,0.032,0.798
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_063_001,Right inner nuclear layer,morphology,3995,121,0.011,-0.021,0.866
+IMPC_EYE_002,Eye Morphology,IMPC_EYE_064_001,Right outer nuclear layer,morphology,3997,121,0.015,0.127,0.411
+IMPC_EYE_001,Eye Morphology,IMPC_EYE_068_001,Left total retinal thickness,morphology,8765,305,0.001,-0.004,0.947
+IMPC_EYE_002,Eye Morphology,IMPC_EYE_069_001,Left inner nuclear layer,morphology,4073,121,0.022,-0.233,0.909
+IMPC_EYE_002,Eye Morphology,IMPC_EYE_070_001,Left outer nuclear layer,morphology,4072,121,0.018,0.153,
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_001_001,Conditioning Baseline Freeze Count,behavior,1551,135,0.196,0.154,0.343
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_006_001,Conditioning Baseline Maximum Motion Index,behavior,1551,108,,-0.298,0.655
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_007_001,Context Freeze Count,behavior,1551,135,0.027,0.049,0.866
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_008_001,Context Freezing Time,behavior,1551,135,0.034,-0.011,0.929
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_012_001,Context Maximum Motion Index,behavior,1551,108,,-0.06,0.626
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_018_001,Cue Baseline Maximum Motion Index,behavior,1549,108,,-0.376,0.683
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_021_001,Cue Tone % Freezing Time,behavior,1550,108,,0.014,0.72
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_094_001,Conditioning Tone Maximum Motion Index,behavior,1551,108,,-0.033,0.487
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_095_001,Conditioning Shock Average Motion Index,behavior,1551,108,,0.463,0.586
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_096_001,Conditioning Shock Minimum Motion Index,behavior,1551,108,,0.024,0.21
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_097_001,Conditioning Shock Maximum Motion Index,behavior,1551,108,,0.481,0.719
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_099_001,Conditioning Post-shock Freezing Time,behavior,1551,135,0.09,0.112,0.88
+IMPC_FEA_001,Fear Conditioning,IMPC_FEA_103_001,Conditioning Post-shock Maximum Motion Index,behavior,1551,108,,0.048,0.535
+IMPC_GRS_001,Grip Strength,IMPC_GRS_008_001,Forelimb grip strength measurement mean,physiology,83155,4157,0.015,-0.178,0.499
+IMPC_GRS_001,Grip Strength,IMPC_GRS_009_001,Forelimb and hindlimb grip strength measurement mean,physiology,83067,4158,0.038,-0.308,0.552
+IMPC_GRS_001,Grip Strength,IMPC_GRS_011_001,Forelimb and hindlimb grip strength normalised against body weight,physiology,82998,4156,,-0.302,0.461
+IMPC_HWT_001,Heart Weight,IMPC_HWT_008_001,Heart weight,morphology,71786,3867,0.073,-0.56,0.655
+IMPC_HEM_002,Hematology,IMPC_HEM_001_001,White blood cell count,physiology,73628,3652,0.24,0.814,0.344
+IMPC_HEM_002,Hematology,IMPC_HEM_002_001,Red blood cell count,physiology,75119,3683,0.024,0.323,0.196
+IMPC_HEM_002,Hematology,IMPC_HEM_003_001,Hemoglobin,physiology,75074,3683,0.004,-0.014,0.228
+IMPC_HEM_002,Hematology,IMPC_HEM_004_001,Hematocrit,physiology,75103,3683,,0.231,0.402
+IMPC_HEM_002,Hematology,IMPC_HEM_008_001,Platelet count,physiology,74953,3681,0.207,1.069,0.319
+IMPC_HEM_002,Hematology,IMPC_HEM_029_001,Neutrophil differential count,physiology,37519,1718,,-0.215,0.481
+IMPC_HEM_002,Hematology,IMPC_HEM_030_001,Neutrophil cell count,physiology,34421,1495,0.206,-0.51,0.386
+IMPC_HEM_002,Hematology,IMPC_HEM_031_001,Lymphocyte differential count,physiology,38837,1763,,-0.103,0.473
+IMPC_HEM_002,Hematology,IMPC_HEM_032_001,Lymphocyte cell count,physiology,34256,1483,0.183,-0.586,0.287
+IMPC_HEM_002,Hematology,IMPC_HEM_033_001,Monocyte differential count,physiology,38805,1761,,0.118,0.405
+IMPC_HEM_002,Hematology,IMPC_HEM_034_001,Monocyte cell count,physiology,34262,1483,0.132,-0.301,0.045
+IMPC_HEM_002,Hematology,IMPC_HEM_035_001,Eosinophil differential count,physiology,37821,1760,,0.046,0.472
+IMPC_HEM_002,Hematology,IMPC_HEM_036_001,Eosinophil cell count,physiology,34246,1483,0.145,-0.27,0.236
+IMPC_HEM_002,Hematology,IMPC_HEM_037_001,Basophil cell count,physiology,33765,1491,0.082,-0.108,0.36
+IMPC_HEM_002,Hematology,IMPC_HEM_038_001,Basophil differential count,physiology,37050,1764,,-0.102,0.512
+IMPC_HEM_002,Hematology,IMPC_HEM_039_001,Large Unstained Cell (LUC) count,physiology,17501,703,0.278,-0.564,0.68
+IMPC_HEM_002,Hematology,IMPC_HEM_040_001,Large Unstained Cell (LUC) differential count,physiology,17498,702,,-0.118,0.655
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_001_001,Spleen weight,morphology,6040,616,0.347,2.218,0.398
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_002_001,Percentage of live gated events in Panel A,immunology,4140,565,,0.322,0.304
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_003_001,T cells (panel A),immunology,4422,549,0.013,-0.019,0.823
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_004_001,NKT cells (panel A),immunology,4421,578,0.15,-0.657,0.648
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_006_001,Others,immunology,4270,578,0.042,0.322,0.741
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_007_001,CD4 T cells,immunology,4422,549,0.016,0.098,0.742
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_008_001,CD8 T cells,immunology,4417,549,0.018,0.143,0.859
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_009_001,DN T cells,immunology,4399,546,0.281,-1.174,0.694
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_010_001,DP T cells,immunology,3194,521,0.023,0.01,0.617
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_011_001,CD4 NKT cells,immunology,4269,549,0.314,-0.948,0.664
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_012_001,CD8 NKT cells,immunology,4251,546,0.062,0.252,0.631
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_013_001,DN NKT cells,immunology,4251,574,0.102,-0.481,0.777
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_014_001,CD4 CD25+ T cells,immunology,4414,549,0.052,0.194,
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_015_001,CD4 CD25- T cells,immunology,4414,549,0.016,0.076,0.764
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_016_001,CD8 CD25+ T cells,immunology,3733,470,0.112,0.219,0.905
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_022_001,CD8 CD25+ NKT cells,immunology,3715,467,0.117,0.189,0.793
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_023_001,CD8 CD25- NKT cells,immunology,3715,467,0.032,0.161,0.592
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_025_001,DN CD25- NKT cells,immunology,3715,466,0.192,-0.599,0.728
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_026_001,Total number of acquired events in Panel A,immunology,4189,577,0.013,-0.059,0.38
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_027_001,Total number of acquired events in Panel B,immunology,4198,577,0.024,-0.194,0.794
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_028_001,CD4 CD44+CD62L- T cells,immunology,4414,549,0.082,-0.204,0.715
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_029_001,CD4 CD44+CD62L+ T cells,immunology,4174,533,0.053,0.251,0.753
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_030_001,CD4 CD44-CD62L+ T cells,immunology,3886,470,0.034,0.124,0.836
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_031_001,CD4 CD44-CD62L- T cells,immunology,2491,432,0.029,-0.053,0.66
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_032_001,CD8 CD44+CD62L- T cells,immunology,4414,549,0.029,0.056,0.74
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_033_001,CD8 CD44+CD62L+ T cells,immunology,4414,549,0.045,0.257,0.751
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_034_001,CD8 CD44-CD62L+ T cells,immunology,4414,549,0.019,0.076,0.845
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_035_001,CD8 CD44-CD62L- T cells,immunology,3192,521,0.051,-0.129,0.609
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_036_001,DN CD44+CD62L- T cells,immunology,4243,545,0.377,-1.127,0.741
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_038_001,DN CD44-CD62L+ T cells,immunology,4243,545,0.315,-0.982,0.711
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_039_001,DN CD44-CD62L- T cells,immunology,3173,517,0.405,1.051,0.797
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_040_001,CD4 CD44+CD62L- NKT cells,immunology,4249,547,0.365,-0.986,0.678
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_041_001,CD4 CD44+CD62L+ NKT cells,immunology,4261,549,0.04,-0.133,0.385
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_042_001,CD4 CD44-CD62L+ NKT cells,immunology,4261,549,0.122,-0.318,
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_043_001,CD8 CD44+CD62L- NKT cells,immunology,4243,546,0.038,-0.008,0.517
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_044_001,CD8 CD44+CD62L+ NKT cells,immunology,4243,546,0.096,0.354,0.596
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_045_001,CD8 CD44-CD62L+ NKT cells,immunology,4243,546,0.065,-0.185,0.257
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_047_001,DN CD44+CD62L+ NKT cells,immunology,4243,545,0.028,-0.043,0.763
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_048_001,DN CD44-CD62L+ NKT cells,immunology,4243,545,0.644,-0.517,0.155
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_050_001,Neutrophils,immunology,4265,449,0.047,0.175,0.433
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_051_001,Monocytes,immunology,4245,448,0.046,0.247,0.29
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_052_001,Eosinophils,immunology,4265,449,0.083,-0.243,0.366
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_053_001,NK Cells (panel B),immunology,3872,505,0.023,0.071,0.62
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_054_001,NK Subsets (Q1),immunology,4169,510,0.105,-0.274,
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_055_001,NK Subsets (Q2),immunology,4169,510,0.041,-0.127,0.664
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_056_001,NK Subsets (Q3),immunology,3649,409,0.212,0.841,0.481
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_057_001,NK Subsets (Q4),immunology,3649,409,0.056,0.265,0.586
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_058_001,NKT Cells (panel B),immunology,3872,502,0.191,-0.691,0.843
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_059_001,NKT Subsets (Q1),immunology,4169,510,0.091,-0.342,0.751
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_060_001,NKT Subsets (Q3),immunology,3646,407,0.353,-0.917,0.571
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_061_001,T Cells (panel B),immunology,4265,576,0.013,-0.019,0.761
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_066_001,Follicular B Cells,immunology,2561,460,0.029,0.1,0.886
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_068_001,Transitional B Cells,immunology,1601,317,0.137,0.444,0.058
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_070_001,MZB,immunology,1165,221,0.036,-0.082,0.836
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_071_001,MZB (CD21/35 high),immunology,2200,224,0.061,0.137,0.858
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_072_001,cDCs,immunology,4260,577,0.194,0.897,0.529
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_073_001,cDCs CD11b Type,immunology,4260,577,0.295,1.044,0.524
+IMPC_IMM_001,Immunophenotyping,IMPC_IMM_074_001,pDCs,immunology,2569,439,0.124,-0.341,0.9
+ICS_IMM_002,Immunophenotyping,IMPC_IMM_075_001,RP Macrophage (F4/80+),physiology,951,146,0.057,0.247,0.637
+IMPC_CAL_003,Indirect Calorimetry,IMPC_CAL_008_001,Total food intake,behavior,16108,876,0.027,0.135,0.728
+IMPC_CAL_003,Indirect Calorimetry,IMPC_CAL_017_001,Respiratory Exchange Ratio,physiology,29638,2179,,0.432,0.611
+IMPC_CAL_003,Indirect Calorimetry,IMPC_CAL_021_001,Total water intake,behavior,9823,743,0.037,0.141,0.491
+IMPC_IPG_001,Intraperitoneal glucose tolerance test (IPGTT),IMPC_IPG_010_001,Fasted blood glucose concentration,physiology,81056,4424,0.035,0.308,0.399
+IMPC_IPG_001,Intraperitoneal glucose tolerance test (IPGTT),IMPC_IPG_011_001,Initial response to glucose challenge,physiology,80897,4424,0.173,0.643,0.125
+IMPC_IPG_001,Intraperitoneal glucose tolerance test (IPGTT),IMPC_IPG_012_001,Area under glucose response curve,physiology,80709,4424,0.462,1.233,0.224
+IMPC_OFD_001,Open Field,IMPC_OFD_009_001,Whole arena average speed,behavior,70202,3367,0.072,0.457,0.52
+IMPC_OFD_001,Open Field,IMPC_OFD_010_001,Periphery distance travelled,behavior,69000,3332,0.09,0.485,0.549
+IMPC_OFD_001,Open Field,IMPC_OFD_011_001,Periphery resting time,behavior,37620,1577,0.033,0.155,0.66
+IMPC_OFD_001,Open Field,IMPC_OFD_012_001,Periphery permanence time,behavior,70171,3367,0.002,-0.014,0.644
+IMPC_OFD_001,Open Field,IMPC_OFD_014_001,Center distance travelled,behavior,68997,3332,0.054,0.193,0.652
+IMPC_OFD_001,Open Field,IMPC_OFD_015_001,Center resting time,behavior,37617,1577,0.034,-0.039,0.46
+IMPC_OFD_001,Open Field,IMPC_OFD_016_001,Center permanence time,behavior,70168,3367,0.013,0.056,0.633
+IMPC_OFD_001,Open Field,IMPC_OFD_017_001,Center average speed,behavior,64009,3088,0.074,-0.319,0.629
+IMPC_OFD_001,Open Field,IMPC_OFD_018_001,Latency to center entry,behavior,38012,1591,0.066,0.116,0.441
+IMPC_OFD_001,Open Field,IMPC_OFD_019_001,Number of center entries,behavior,37999,1590,0.016,0.197,0.674
+IMPC_OFD_001,Open Field,IMPC_OFD_020_001,Distance travelled - total,behavior,68018,3285,0.074,0.434,0.566
+IMPC_OFD_001,Open Field,IMPC_OFD_021_001,Number of rears - total,behavior,49728,2537,0.04,0.111,0.649
+IMPC_OFD_001,Open Field,IMPC_OFD_022_001,Percentage center time,behavior,65188,3123,,0.067,0.633
